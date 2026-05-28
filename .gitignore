@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+novel-env/
+venv/
+.env
+
+# Model files
+*.gguf
+models/
+
+# CUDA / GPU installers
+*.exe
+*.tar.xz
+*.whl
+CUDA_Setup/
+cuda_runtime.zip
+install_*.bat
+install_*.ps1
+start_gpu*.ps1
+
+# IDE
+.idea/
+.vscode/
+
+# Claude
+.claude/
+.sisyphus/
+
+# Node
+node_modules/
+
+# Database
+*.db
+
+# Settings (contains API keys)
+settings.json
+
+# Temp files
+*.tmp
+*.zip
+
+# Story bible generated images
+story_bible/**/*.png
+story_bible/**/*.jpg
+story_bible/**/*.jpeg
+story_bible/**/*.deb
+
+# OS
+.DS_Store
+Thumbs.db
